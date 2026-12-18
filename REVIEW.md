@@ -1,7 +1,7 @@
 ---
 tags: [personal, reference]
 created: 2026-10-10
-updated: 2026-11-18
+updated: 2026-12-18
 status: active
 ---
 
@@ -117,7 +117,7 @@ events keep their IANA zone.
 
 ## Verification
 
-CI (`.github/workflows/ci.yml`, pull requests to `main`, Node 24, pnpm 10)
+CI (`.github/workflows/ci.yml`, pull requests to `main`, Node 26, pnpm 10)
 runs `pnpm install --frozen-lockfile`, `pnpm test` and `pnpm typecheck`;
 `publish-npm.yml` repeats them on release before `pnpm build` and
 `npm publish --access public --provenance`. The pre-commit hook runs

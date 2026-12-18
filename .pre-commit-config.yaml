@@ -14,13 +14,13 @@ repos:
     hooks:
       - id: dayjs-util-typecheck
         name: dayjs-util typecheck
-        entry: corepack pnpm run typecheck
+        entry: pnpm run typecheck
         language: system
         pass_filenames: false
         files: \.(ts|tsx)$
       - id: dayjs-util-test
         name: dayjs-util test
-        entry: corepack pnpm run test
+        entry: pnpm run test
         language: system
         pass_filenames: false
         files: \.(ts|tsx)$
